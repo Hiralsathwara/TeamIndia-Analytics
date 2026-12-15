@@ -281,8 +281,8 @@ elif menu == "Analysis":
                 var_name="Player",
                 value_name="Value"
             )
-            st.caption("Melted Dataframe")
-            st.dataframe(compare_df_melted)
+            # st.caption("Melted Dataframe")
+            # st.dataframe(compare_df_melted)
 
             # Separate charts for different metric scales
             columns = st.columns(3)
