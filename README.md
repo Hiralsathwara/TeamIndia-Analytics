@@ -1,4 +1,4 @@
-# 🏏 TeamIndia Analytics
+# 🏏 TeamIndia Analytics -- https://teamindia-analytics.streamlit.app/
 
 An interactive cricket analytics dashboard for exploring Indian cricket player statistics, comparing individual performances, and discovering insights through data visualization.
 
